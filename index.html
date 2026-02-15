@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MethdAI | Future of Robotics</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Rajdhani:wght@300;400;500;600;700&family=Inter:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <div class="background-overlay"></div>
+    <div class="particles" id="particles-js"></div>
+
+    <nav class="glass-nav">
+        <div class="logo-container">
+            <img src="assets/images/logo.png" alt="MethdAI Logo" class="nav-logo">
+            <span class="logo-text">MethdAI</span>
+        </div>
+        <div class="menu-toggle" id="mobile-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#g1">Unitree G1</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <!-- HERO SECTION -->
+    <section id="hero" class="hero-section">
+        <div class="hero-content">
+            <h1 class="glitch" data-text="BUILDING THE FUTURE">BUILDING THE FUTURE</h1>
+            <p class="hero-sub">Advanced Humanoids & Robotic Systems</p>
+            <a href="#g1" class="btn-neon">Explore Technology</a>
+        </div>
+
+        <!-- EVENT SHOWCASE SECTION (Moved loop) -->
+        <div class="event-showcase glass-panel">
+            <div class="event-container">
+                <div class="event-logo">
+                    <img src="assets/images/events/india_ai_summit_logo.png" alt="India AI Impact Summit 2026 Logo">
+                </div>
+                <div class="event-details">
+                    <h2>Catch Us Live at <span class="highlight-text">India AI Impact Summit 2026</span></h2>
+                    <p class="event-location">📍 Hall 6, Pod 6P178 | Bharat Mandapam</p>
+                    <p class="event-description">Building Intelligent Machines. Empowering Intelligent Minds.</p>
+                </div>
+                <div class="event-banner">
+                    <img src="assets/images/events/methdai_summit_banner.jpg" alt="MethdAI Summit Banner">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- UNITREE G1 SECTION -->
+    <section id="g1" class="section-container">
+        <h2 class="section-title">Unitree G1 Humanoid</h2>
+        <div class="g1-grid">
+            <div id="g1-image-container" class="g1-visual">
+                <iframe width="100%" height="100%" src="https://www.youtube.com/embed/d25Eix41pIE"
+                    title="Unitree G1 Demo" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen></iframe>
+            </div>
+
+            <div class="g1-details">
+                <!-- Technical Progress -->
+                <div class="tech-card glass-panel">
+                    <h3>Technical Progress</h3>
+
+                    <div class="tech-item">
+                        <h4>Control System & SDK</h4>
+                        <p>Implemented a robust low-level control interface using our custom SDK. High-performance
+                            visual data streaming via websocket architecture. Real-time middleware integration for
+                            seamless communication.</p>
+                    </div>
+
+                    <div class="tech-item">
+                        <h4>Navigation</h4>
+                        <p><strong>Custom Stack:</strong> Proprietary navigation solution developed by our engineering
+                            team.</p>
+                        <p><strong>Proprietary OS:</strong> Our custom Robot Operating System is operational, with
+                            ongoing development for multi-robot coordination nodes.</p>
+                    </div>
+
+                    <div class="tech-item">
+                        <h4>Data Collection</h4>
+                        <ul>
+                            <li><strong>XR Teleoperation:</strong> Immersive VR-based control system with refined hand
+                                remapping.</li>
+                            <li><strong>Whole-Body Control:</strong> Advanced stability optimization and safety limit
+                                enforcement for reliable operation.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Whole Body Policy & Data Processing -->
+        <div class="g1-advanced-grid">
+            <div class="tech-card glass-panel">
+                <h3>Data Processing & VLAs</h3>
+                <p>We developed a Vision-Language-Action (VLA) model to enable robots to generalize across different
+                    tasks and operate efficiently in industrial environments. The system allows the robot to understand
+                    conversational instructions, accurately track objects, and execute tasks with high speed and
+                    reliability. By combining perception, language understanding, and precise control, the robot can
+                    adapt to dynamic workflows and improve productivity on the factory floor.</p>
+                <div class="tech-divider"></div>
+                <h4>Core Capabilities</h4>
+                <p><strong>Reinforcement Learning (RL):</strong> Leveraging advanced RL algorithms for robust locomotion
+                    and manipulation.</p>
+                <p><strong>VR Teleoperation:</strong> High-fidelity human training pipeline using Oculus Meta VR systems
+                    for simplified data collection.</p>
+                <p><strong>Foundation Models:</strong> Utilizing state-of-the-art foundation models for improved
+                    reasoning and adaptability.</p>
+            </div>
+
+            <div class="tech-card glass-panel">
+                <h3>Simulations & Digital Twins</h3>
+                <p><strong>High-Fidelity Physics:</strong> Comprehensive simulation environments for safe and rapid
+                    policy iteration.</p>
+                <p><strong>Sim2Real Transfer:</strong> Robust pipelines for transferring policies from simulation to the
+                    physical world with minimal performance loss.</p>
+                <p><strong>Whole Body Control:</strong> Unified control strategies integrating manipulation and
+                    locomotion.</p>
+            </div>
+        </div>
+
+        <!-- Pick and Place Demo -->
+        <div class="demo-section glass-panel">
+            <h3>Newspaper/Book Pick and Place Demo</h3>
+            <div class="demo-steps">
+                <div class="step">
+                    <span class="step-icon">🎯</span>
+                    <h4>Navigation</h4>
+                    <p>Advanced object detection & custom path planning algorithms.</p>
+                </div>
+                <div class="step">
+                    <span class="step-icon">🦾</span>
+                    <h4>Manipulation</h4>
+                    <p>Hybrid approach combining classical Inverse Kinematics with modern Learning-based Policies.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AFFILIATIONS SECTION -->
+    <section class="affiliations-section">
+        <h2 class="section-title" style="text-align: center; margin-bottom: 2rem;">Industry Affiliations</h2>
+        <div class="scrolling-banner">
+            <div class="banner-content">
+                <img src="assets/images/partners/google.jpg" alt="Google AI Academy">
+                <img src="assets/images/partners/nvidia.jpg" alt="NVIDIA Connect">
+                <img src="assets/images/partners/aws.jpg" alt="AWS EdStart">
+                <img src="assets/images/partners/microsoft.jpg" alt="Microsoft for Startups">
+                <!-- Duplicate for seamless scroll -->
+                <img src="assets/images/partners/google.jpg" alt="Google AI Academy">
+                <img src="assets/images/partners/nvidia.jpg" alt="NVIDIA Connect">
+                <img src="assets/images/partners/aws.jpg" alt="AWS EdStart">
+                <img src="assets/images/partners/microsoft.jpg" alt="Microsoft for Startups">
+            </div>
+        </div>
+    </section>
+
+    <!-- ADDITIONAL PROJECTS SECTION -->
+    <section id="projects" class="section-container">
+        <h2 class="section-title">Additional Projects</h2>
+        <div class="projects-grid">
+            <!-- Reachy Mini -->
+            <div class="project-card glass-panel">
+                <div class="project-image-container">
+                    <img src="assets/images/reachy_mini.jpg" alt="Reachy Mini" class="project-img">
+                </div>
+                <div class="project-info">
+                    <h3>Reachy Mini</h3>
+                    <p>A biologically inspired robotic head and arm system from Huggingface, designed for expressive
+                        interaction and research.</p>
+                    <span class="status-badge">Research</span>
+                </div>
+            </div>
+
+            <!-- SO-101 Robotic Arm -->
+            <div class="project-card glass-panel">
+                <div class="project-image-container">
+                    <img src="assets/images/so_101.jpg" alt="SO-101 Robotic Arm" class="project-img">
+                </div>
+                <div class="project-info">
+                    <h3>SO-101 Robotic Arm</h3>
+                    <p>Compact 5-DOF educational manipulator. Simulates industrial arms with servo-driven joints (Base,
+                        Shoulder, Elbow, Wrist, Gripper).</p>
+                    <p>Perfect for learning robotics fundamentals and electronics.</p>
+                    <span class="status-badge">Educational</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EDTECH & CONTACT SECTION -->
+    <section id="contact" class="footer-section">
+        <div class="footer-content glass-panel">
+            <div class="edtech-info">
+                <h3>MethdAI Education</h3>
+                <p>Empowering the next generation of AI & Robotics engineers.</p>
+                <a href="https://www.methdai.com/" target="_blank" class="link-highlight">Visit our EdTech Platform</a>
+            </div>
+
+            <div class="contact-info">
+                <h3>Contact Us</h3>
+                <address>
+                    B 99, B Block, Sector 2<br>
+                    Noida, UP 201301<br>
+                    <a href="tel:01204113301">0120 4113301</a><br>
+                    <a href="mailto:contact@methdai.com">contact@methdai.com</a>
+                </address>
+                <img src="assets/images/logo.png" alt="MethdAI Logo" class="footer-logo">
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 MethdAI. All Rights Reserved.
+        </div>
+    </section>
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
